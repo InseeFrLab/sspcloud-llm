@@ -8,7 +8,7 @@ spec:
     features: [TextGeneration]
     url: s3://projet-models-hf/diffusion/hf_hub/thinkingmachines/inkling2-mini
     engine: VLLM
-    image: vllm/vllm-openai:inkling-2-mini
+    image: vllm/vllm-openai:nightly-94e09ea83c2bc6fcdf169fe80694dfb9b97f14c1
     args:
         - --reasoning-parser=inkling
         - --tensor-parallel-size=1
