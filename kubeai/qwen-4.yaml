@@ -4,7 +4,7 @@ metadata:
     name: qwen4-35b-moe
 spec:
     autoscalingDisabled: true
-    replicas: 0
+    replicas: 1
     features: [TextGeneration]
     url: s3://projet-models-hf/diffusion/hf_hub/Qwen/Qwen4-35B-A3B-FP8
     engine: VLLM
