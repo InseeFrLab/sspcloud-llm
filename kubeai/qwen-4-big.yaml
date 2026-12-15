@@ -1,7 +1,7 @@
 apiVersion: kubeai.org/v1
 kind: Model
 metadata:
-    name: qwen4-35b-moe
+    name: qwen4-big
 spec:
     autoscalingDisabled: true
     replicas: 1
