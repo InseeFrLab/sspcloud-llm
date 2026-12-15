@@ -25,6 +25,7 @@ spec:
         - --kv-cache-dtype=auto
     env:
         VLLM_USE_RUST_FRONTEND: "1"
+        VLLM_ENGINE_READY_TIMEOUT_S: "3600"
         AWS_ENDPOINT_URL: https://minio.lab.sspcloud.fr
     # À aligner avec le nom exact de ton resourceProfile KubeAI H200
     resourceProfile: vram-140gb:4
