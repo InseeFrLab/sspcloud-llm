@@ -1,7 +1,7 @@
 apiVersion: kubeai.org/v1
 kind: Model
 metadata:
-    name: glm-5-3-flash-moe
+    name: glm-5-3-flash
 spec:
     autoscalingDisabled: true
     replicas: 0
