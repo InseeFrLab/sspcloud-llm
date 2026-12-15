@@ -4,12 +4,10 @@ metadata:
     name: glm-5-3-flash
 spec:
     autoscalingDisabled: true
-    replicas: 0
+    replicas: 1
     features: [TextGeneration]
-    # Vérifie le chemin exact sur ton bucket MinIO
     url: s3://projet-models-hf/diffusion/hf_hub/zai-org/GLM-5.3-Flash
     engine: VLLM
-    # Nécessite un build vLLM avec support GLM5Next et FlashInfer >= 0.6.17
     image: vllm/vllm-openai:v0.35.0
     args:
         - --tokenizer-mode=glm5_next
