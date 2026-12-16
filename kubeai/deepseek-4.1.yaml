@@ -17,7 +17,7 @@ spec:
         - --max-model-len=auto
         - --tensor-parallel-size=4
         - --mm-encoder-tp-mode data
-        - "--engram-config={\"cpu_offload\":true}'"
+        - "--engram-config={\"cpu_offload\":true}"
     env:
         VLLM_USE_RUST_FRONTEND: "1"
         VLLM_ENGINE_READY_TIMEOUT_S: "3600"
