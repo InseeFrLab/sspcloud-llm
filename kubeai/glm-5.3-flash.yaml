@@ -14,10 +14,11 @@ spec:
         - --reasoning-parser=glm47
         - --tool-call-parser=glm47
         - --enable-auto-tool-choice
-        - --max-model-len=131072
+        - --max-model-len=auto
         - --tensor-parallel-size=4
         - --enable-expert-parallel
-        - --enable-prefix-caching
+        - --no-enable-prefix-caching
+        - --enforce-eager
         - --trust-remote-code
         - --disable-flashinfer-autotune
         - --kv-cache-dtype=auto
@@ -25,5 +26,4 @@ spec:
         VLLM_USE_RUST_FRONTEND: "1"
         VLLM_ENGINE_READY_TIMEOUT_S: "3600"
         AWS_ENDPOINT_URL: https://minio.lab.sspcloud.fr
-    # À aligner avec le nom exact de ton resourceProfile KubeAI H200
     resourceProfile: vram-140gb:4
