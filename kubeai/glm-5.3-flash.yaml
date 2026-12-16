@@ -18,7 +18,6 @@ spec:
         - --tensor-parallel-size=4
         - --enable-expert-parallel
         - --no-enable-prefix-caching
-        - --enforce-eager
         - --trust-remote-code
         - --disable-flashinfer-autotune
         - --kv-cache-dtype=auto
