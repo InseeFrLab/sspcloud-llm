@@ -13,12 +13,13 @@ spec:
         - --tokenizer-mode=mistral
         - --config-format=mistral
         - --max-num-seqs=32
+        - --data-parallel-size=2
         - '--speculative-config={"method": "mtp", "num_speculative_tokens": 3}'
         - --reasoning-parser=mistral
         - --tool-call-parser=mistral
         - --enable-auto-tool-choice
         - --max-model-len=1048576
-    resourceProfile: vram-94gb:1
+    resourceProfile: 2vram-94gb:1
     env:
         VLLM_ENGINE_READY_TIMEOUT_S: "3600"
         AWS_ENDPOINT_URL: https://minio.lab.sspcloud.fr
