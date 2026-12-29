@@ -19,6 +19,6 @@ spec:
         - --max-model-len=131072
         - --enable-chunked-prefill
         - --chat-template=examples/tool_chat_template_gemma4.jinja
-    resourceProfile: vram-94gb:1
+    resourceProfile: vram-80gb:1
     env:
         AWS_ENDPOINT_URL: https://minio.lab.sspcloud.fr
