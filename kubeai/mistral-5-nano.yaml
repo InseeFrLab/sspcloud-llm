@@ -1,0 +1,24 @@
+apiVersion: kubeai.org/v1
+kind: Model
+metadata:
+    name: mistral-5-nano
+spec:
+    autoscalingDisabled: true
+    replicas: 1
+    features: [TextGeneration]
+    url: s3://projet-models-hf/diffusion/hf_hub/mistralai/NemoChonk-Nano-95B-A7B-Preview
+    engine: VLLM
+    image: vllm/vllm-openai:nightly-e48a6315fb225a65fdf0c48f84c0754207944c97
+    args:
+        - --tokenizer-mode=mistral
+        - --config-format=mistral
+        - --load-format=mistral
+        - '--speculative-config={"method": "mtp", "num_speculative_tokens": 3}'
+        - --reasoning-parser=mistral
+        - --tool-call-parser=mistral
+        - --enable-auto-tool-choice
+        - --max-model-len=1048576
+    resourceProfile: vram-94gb:1
+    env:
+        VLLM_ENGINE_READY_TIMEOUT_S: "3600"
+        AWS_ENDPOINT_URL: https://minio.lab.sspcloud.fr
