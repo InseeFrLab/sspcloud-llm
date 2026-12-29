@@ -12,7 +12,7 @@ spec:
     args:
         - --tokenizer-mode=mistral
         - --config-format=mistral
-        - --load-format=mistral
+        #- --load-format=mistral
         - '--speculative-config={"method": "mtp", "num_speculative_tokens": 3}'
         - --reasoning-parser=mistral
         - --tool-call-parser=mistral
